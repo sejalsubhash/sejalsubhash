@@ -1,161 +1,161 @@
-<h1 align="center">Hi 👋, I'm Sejal Pawar</h1>
-<h3 align="center">☁️ Cloud & DevOps Enthusiast | Automating Infrastructure with AWS & CI/CD</h3>
+ <h1 align="center">Hi 👋, I'm Sejal Pawar</h1>
+
+<h3 align="center">☁️ AWS Cloud & DevOps Engineer | Cloud Architecture | Automation | CI/CD</h3>
 
 <p align="center">
-  <img src="https://miro.medium.com/v2/resize:fit:720/1*H_h5eB3YWqvgW_xodb4Vow.gif" width="300" alt="Cloud GIF">
+  <img src="https://miro.medium.com/v2/resize:fit:720/1*H_h5eB3YWqvgW_xodb4Vow.gif" width="300" alt="Cloud and DevOps Animation">
 </p>
 
----
-
 <p align="center">
-  👩‍💻 I'm a passionate Cloud and DevOps enthusiast who thrives on building scalable, reliable, and automated cloud infrastructures. <br>
-  With hands-on experience in tools like <strong>AWS, Jenkins, <!-- Docker, Terraform,</strong> --> and <strong>GitHub Actions</strong>, <br>
-  I aim to bridge the gap between development and operations through effective CI/CD practices. <br><br>
-  🔧 Currently deep-diving into <strong>Infrastructure as Code (IaC)</strong>, container orchestration, and monitoring solutions <br>
-  to help teams release faster with confidence. <br><br>
-  🚀 Eager to grow as a Cloud/DevOps Engineer and contribute to projects that challenge me to learn and innovate every day!
-</p>
-
----
-
-### 🛠️ Skills & Technologies
-
-#### 🖥️ OS & Networking  
-<a href="https://www.linux.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-</a>
-
----
-
-#### ☁️ Cloud Platforms  
-<a href="https://aws.amazon.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="60" height="60"/>
-</a>
-
----
-
-#### 📂 Version Control  
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/" target="_blank">
-  <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub" width="40" height="40"/>
-</a>
-
----
-
-#### 🧩 Programming & Scripting  
-<a href="https://www.python.org/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.gnu.org/software/bash/" target="_blank">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" alt="Bash" width="40" height="40"/>
-</a>
-
----
-
-#### 🏗️ Infrastructure as Code  
- 
-<a href="https://www.terraform.io/" target="_blank">
-  <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="Terraform" width="40" height="40"/>
-</a>
- <a href="https://www.ansible.com/" target="_blank">
-  <img src="https://cdn.worldvectorlogo.com/logos/ansible.svg" alt="Ansible" width="40" height="40"/>
-</a>
-
-<a href="https://aws.amazon.com/cloudformation/" target="_blank">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzGLlPqpEbrb9yFSfCEqzAFsan5rowLjjhgA&s" alt="CloudFormation" width="40" height="40"/>
-</a>
-
-
----
-
-#### 🚀 CI/CD  
-<a href="https://www.jenkins.io/" target="_blank">
-  <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="40" height="40"/>
-</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/features/actions" target="_blank">
-  <img src="https://avatars.githubusercontent.com/u/44036562?s=280&v=4" alt="GitHub Actions" width="40" height="40"/>
-</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://aws.amazon.com/codepipeline/" target="_blank">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxlVDYg-4tYN1ejr_S4jI_Q4X-P2OAcjgigQ&s" alt="AWS CodePipeline" width="40" height="40"/>
-</a>
-
----
-
-<!-- 
----
-#### 🔐 Security & Compliance  
-<a href="https://www.sonarsource.com/products/sonarqube/" target="_blank">
-  <img src="https://seeklogo.com/images/S/sonarqube-logo-6F6A4E06CE-seeklogo.com.png" alt="SonarQube" width="40" height="40"/>
-</a>
-<a href="https://owasp.org/" target="_blank">
-  <img src="https://owasp.org/assets/images/logo.png" alt="OWASP" width="40" height="40"/>
-</a>
-<a href="https://aquasecurity.github.io/trivy/" target="_blank">
-  <img src="https://avatars.githubusercontent.com/u/5429470?s=200&v=4" alt="Trivy" width="40" height="40"/>
-</a>
-
----
--->
-#### 📦 Containers & Orchestration  
-<a href="https://www.docker.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/>
-</a> &nbsp;&nbsp;&nbsp;&nbsp;
-
-<!-- 
-<a href="https://kubernetes.io/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="40" height="40"/>
-</a>
--->
----
-
-#### 📚 Databases  
-<a href="https://www.mysql.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://www.mysql.com/" target="_blank">
-  <img src="https://w7.pngwing.com/pngs/441/460/png-transparent-postgresql-plain-wordmark-logo-icon.png" alt="MySQL" width="40" height="40"/>
-</a>
-
-
-
----
-
-#### 📊 Monitoring & Logging  
-<!--
-<a href="https://prometheus.io/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="Prometheus" width="40" height="40"/>
-</a> &nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://grafana.com/" target="_blank">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" width="40" height="40"/>
-</a>
--->
-<a href="https://aws.amazon.com/cloudwatch/" target="_blank">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTluJb6OizZXPRfLcHyzJahLjc7Ye9xwbfvpQ&s" alt="CloudWatch" width="40" height="40"/>
-</a>
-
----
-
-### 📫 Contact Me
-<!--
-<p align="center">
-  <a href="https://www.linkedin.com/in/sejalspawar" target="_blank">
-    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="30" height="30"/>
+  <a href="https://www.credly.com/badges/fe5e3283-d078-4d0a-b7d1-286081ad1f03/public_url">
+    <img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Solutions Architect Associate">
   </a>
-  &nbsp;
-  <a href="mailto:sejalsubhash1104@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="30" height="30"/>
+  <a href="https://www.credly.com/badges/49aedacb-1c5d-41c7-9bfd-83ad04e11d38/public_url">
+    <img src="https://img.shields.io/badge/ANTHROPIC-Claude%20Certified%20Architect%20--%20Foundation-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude Certified Architect Foundation">
   </a>
 </p>
--->
+
+---
+
+### 👩‍💻 About Me
+
+I'm a passionate **Cloud & DevOps Engineer** focused on designing, implementing, and automating scalable and reliable cloud infrastructure.
+
+- ☁️ Working with **Amazon Web Services (AWS)** and cloud architecture.
+- 🚀 Exploring **Kubernetes, Amazon EKS, Docker, and container orchestration**.
+- 🔧 Building infrastructure using **Terraform and AWS CloudFormation**.
+- ⚙️ Working with **Jenkins, GitHub Actions, and CI/CD automation**.
+- 🔐 Exploring cloud security, IAM, networking, and monitoring solutions.
+- 🤖 Interested in AI-powered development and cloud architecture using **Anthropic Claude**.
+- 🎯 Continuously learning and growing in Cloud Engineering and DevOps.
+
+---
+
+### 🏆 Certifications
+
+<p align="center">
+  <a href="https://www.credly.com/badges/fe5e3283-d078-4d0a-b7d1-286081ad1f03/public_url">
+    <img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Solutions Architect Associate"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/49aedacb-1c5d-41c7-9bfd-83ad04e11d38/public_url">
+    <img src="https://img.shields.io/badge/ANTHROPIC-Claude%20Certified%20Architect%20--%20Foundation-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude Certified Architect Foundation"/>
+  </a>
+</p>
+
+---
+
+## 🛠️ Skills & Technologies
+
+### ☁️ Cloud Platform & AWS Services
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS"/>
+  <img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="EC2"/>
+  <img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="S3"/>
+  <img src="https://img.shields.io/badge/VPC-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="VPC"/>
+  <img src="https://img.shields.io/badge/IAM-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white" alt="IAM"/>
+  <img src="https://img.shields.io/badge/EKS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="EKS"/>
+  <img src="https://img.shields.io/badge/ECR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="ECR"/>
+  <img src="https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" alt="Lambda"/>
+  <img src="https://img.shields.io/badge/RDS-527FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="RDS"/>
+  <img src="https://img.shields.io/badge/EFS-527FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="EFS"/>
+  <img src="https://img.shields.io/badge/KMS-DD344C?style=for-the-badge&logo=amazonaws&logoColor=white" alt="KMS"/>
+  <img src="https://img.shields.io/badge/SQS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="SQS"/>
+  <img src="https://img.shields.io/badge/SNS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="SNS"/>
+  <img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white" alt="CloudWatch"/>
+  <img src="https://img.shields.io/badge/CloudFormation-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="CloudFormation"/>
+  <img src="https://img.shields.io/badge/Route_53-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Route 53"/>
+  <img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white" alt="CloudFront"/>
+</p>
+
+### 🚀 DevOps & CI/CD
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/AWS_CodePipeline-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS CodePipeline"/>
+  <img src="https://img.shields.io/badge/AWS_CodeBuild-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS CodeBuild"/>
+</p>
+
+### 📦 Containers & Orchestration
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+  <img src="https://img.shields.io/badge/Amazon_EKS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon EKS"/>
+</p>
+
+### 🏗️ Infrastructure as Code & Configuration Management
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
+  <img src="https://img.shields.io/badge/AWS_CloudFormation-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS CloudFormation"/>
+</p>
+
+### 💻 Programming & Scripting
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML"/>
+</p>
+
+### 📂 Version Control & Collaboration
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
+
+### 🖥️ Operating Systems
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+</p>
+
+### 🗄️ Databases
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+</p>
+
+### 📊 Monitoring & Observability
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Amazon_CloudWatch-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon CloudWatch"/>
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/>
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
+</p>
+
+### 🤖 AI & Developer Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Anthropic_Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude"/>
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
+
+---
+
+### 📫 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sejalspawar" target="_blank">
-    <img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" width="30" height="30"/> LinkedIn
-  </a> |&nbsp;&nbsp;&nbsp;&nbsp;
+    <img src="https://img.icons8.com/color/48/linkedin.png" width="30" height="30" alt="LinkedIn"/> LinkedIn
+  </a>
+  &nbsp; | &nbsp;
   <a href="mailto:sejalsubhash1104@gmail.com">
-    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Email" width="30" height="30"/> sejalsubhash1104@gmail.com
+    <img src="https://img.icons8.com/color/48/gmail-new.png" width="30" height="30" alt="Email"/> Email Me
   </a>
 </p>
 
+---
+
+<p align="center">
+  <i>☁️ Learning | Building | Automating | Innovating 🚀</i>
+</p>
